@@ -571,17 +571,21 @@
             },
             {
               "date": "2026-09",
-              "value": 121.4
+              "value": 121.5
+            },
+            {
+              "date": "2026-10",
+              "value": 121.7
             }
           ],
           "latest": {
-            "value": 121.4,
-            "date": "2026-09"
+            "value": 121.7,
+            "date": "2026-10"
           },
           "yoy": {
             "style": "pct",
-            "value": 4.7,
-            "compare_date": "2025-09",
+            "value": 4.6,
+            "compare_date": "2025-10",
             "direction": "up"
           },
           "stale": false
@@ -1160,16 +1164,20 @@
             {
               "date": "2026-09",
               "value": 119.9
+            },
+            {
+              "date": "2026-10",
+              "value": 121.3
             }
           ],
           "latest": {
-            "value": 119.9,
-            "date": "2026-09"
+            "value": 121.3,
+            "date": "2026-10"
           },
           "yoy": {
             "style": "pct",
-            "value": 3.6,
-            "compare_date": "2025-09",
+            "value": 5.3,
+            "compare_date": "2025-10",
             "direction": "up"
           },
           "stale": false
@@ -1741,16 +1749,20 @@
             {
               "date": "2026-09",
               "value": 120.4
+            },
+            {
+              "date": "2026-10",
+              "value": 121.2
             }
           ],
           "latest": {
-            "value": 120.4,
-            "date": "2026-09"
+            "value": 121.2,
+            "date": "2026-10"
           },
           "yoy": {
             "style": "pct",
-            "value": 0.8,
-            "compare_date": "2025-09",
+            "value": 2.3,
+            "compare_date": "2025-10",
             "direction": "up"
           },
           "stale": false
@@ -2322,16 +2334,20 @@
             {
               "date": "2026-09",
               "value": 122.2
+            },
+            {
+              "date": "2026-10",
+              "value": 122.4
             }
           ],
           "latest": {
-            "value": 122.2,
-            "date": "2026-09"
+            "value": 122.4,
+            "date": "2026-10"
           },
           "yoy": {
             "style": "pct",
-            "value": 0.1,
-            "compare_date": "2025-09",
+            "value": 0.6,
+            "compare_date": "2025-10",
             "direction": "up"
           },
           "stale": false
@@ -3723,16 +3739,20 @@
             {
               "date": "2026-11",
               "value": 105.22
+            },
+            {
+              "date": "2026-12",
+              "value": 92.83
             }
           ],
           "latest": {
-            "value": 105.22,
-            "date": "2026-11"
+            "value": 92.83,
+            "date": "2026-12"
           },
           "yoy": {
             "style": "pct",
-            "value": 64.9,
-            "compare_date": "2025-11",
+            "value": 48.4,
+            "compare_date": "2025-12",
             "direction": "up"
           },
           "stale": false
@@ -3740,5 +3760,5 @@
       ]
     }
   },
-  "last_updated": "2026-11-30T19:45:11Z"
+  "last_updated": "2026-12-07T20:14:58Z"
 }
